@@ -277,18 +277,11 @@
       "date": "12/11/2026",
       "module": "",
       "topic": "Versionamento de código com git",
-      "id": ""
+      "id": "aula-16"
     },
     {
       "day": "Sábado",
       "date": "14/11/2026",
-      "module": "",
-      "topic": "[AULA CANCELADA]",
-      "id": ""
-    },
-    {
-      "day": "Segunda",
-      "date": "16/11/2026",
       "module": "",
       "topic": "[REPOSIÇÃO - 2 AULAS] Desenvolvimento do projeto final",
       "id": ""
@@ -297,27 +290,27 @@
       "day": "Quarta",
       "date": "18/11/2026",
       "module": "",
-      "topic": "AVALIAÇÃO 3",
-      "id": ""
+      "topic": "Versionamento de código com git",
+      "id": "aula-16"
     },
     {
       "day": "Quinta",
       "date": "19/11/2026",
-      "module": "MD4: Projeto Final",
-      "topic": "Desenvolvimento do projeto final",
-      "id": ""
+      "module": "",
+      "topic": "Versionamento de código com git",
+      "id": "aula-16"
     },
     {
       "day": "Quarta",
       "date": "25/11/2026",
       "module": "",
-      "topic": "Desenvolvimento do projeto final",
+      "topic": "AVALIAÇÃO 3",
       "id": ""
     },
     {
       "day": "Quinta",
       "date": "26/11/2026",
-      "module": "",
+      "module": "MD4: Projeto Final",
       "topic": "Desenvolvimento do projeto final",
       "id": ""
     },
@@ -332,21 +325,21 @@
       "day": "Quinta",
       "date": "03/12/2026",
       "module": "",
-      "topic": "Entrega do relatório",
+      "topic": "Desenvolvimento do projeto final",
       "id": ""
     },
     {
       "day": "Quarta",
       "date": "09/12/2026",
       "module": "",
-      "topic": "Apresentação",
+      "topic": "Desenvolvimento do projeto final",
       "id": ""
     },
     {
       "day": "Quinta",
       "date": "10/12/2026",
       "module": "",
-      "topic": "Revisão",
+      "topic": "Entrega do relatório",
       "id": ""
     },
     {
@@ -360,7 +353,7 @@
       "day": "Quarta",
       "date": "16/12/2026",
       "module": "",
-      "topic": "Revisão",
+      "topic": "Apresentação",
       "id": ""
     }
   ]

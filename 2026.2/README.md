@@ -56,15 +56,14 @@
 | Segunda | 09/11/2026 |  | [REPOSIÇÃO - 5 AULAS] Desenvolvimento do projeto final |
 | Quarta | 11/11/2026 | MD3: Evolução de Software | [Manutenção de software](aula-15/) |
 | Quinta | 12/11/2026 |  | Versionamento de código com git |
-| Sábado | 14/11/2026 |  | [AULA CANCELADA] |
-| Segunda | 16/11/2026 |  | [REPOSIÇÃO - 2 AULAS] Desenvolvimento do projeto final |
-| Quarta | 18/11/2026 |  | AVALIAÇÃO 3 |
-| Quinta | 19/11/2026 | MD4: Projeto Final | Desenvolvimento do projeto final |
-| Quarta | 25/11/2026 |  | Desenvolvimento do projeto final |
-| Quinta | 26/11/2026 |  | Desenvolvimento do projeto final |
+| Sábado | 14/11/2026 |  | [REPOSIÇÃO - 2 AULAS] Desenvolvimento do projeto final |
+| Quarta | 18/11/2026 |  | Versionamento de código com git |
+| Quinta | 19/11/2026 |  | Versionamento de código com git |
+| Quarta | 25/11/2026 |  | AVALIAÇÃO 3 |
+| Quinta | 26/11/2026 | MD4: Projeto Final | Desenvolvimento do projeto final |
 | Quarta | 02/12/2026 |  | Desenvolvimento do projeto final |
-| Quinta | 03/12/2026 |  | Entrega do relatório |
-| Quarta | 09/12/2026 |  | Apresentação |
-| Quinta | 10/12/2026 |  | Revisão |
+| Quinta | 03/12/2026 |  | Desenvolvimento do projeto final |
+| Quarta | 09/12/2026 |  | Desenvolvimento do projeto final |
+| Quinta | 10/12/2026 |  | Entrega do relatório |
 | Sábado | 12/12/2026 |  | [AULA CANCELADA] |
-| Quarta | 16/12/2026 |  | Revisão |
+| Quarta | 16/12/2026 |  | Apresentação |
